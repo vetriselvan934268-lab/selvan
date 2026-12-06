@@ -591,6 +591,378 @@ a:focus-visible {
   background: #eef4f5;
 }
 
+.portal-panel {
+  max-width: 900px;
+  margin-inline: auto;
+  padding: clamp(24px, 5vw, 48px);
+  border: 1px solid #dce7e8;
+  background: #fff;
+  box-shadow: 0 22px 60px rgba(19, 58, 70, .07);
+}
+
+.portal-panel h3 {
+  margin: 0 0 12px;
+  color: var(--ink);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(22px, 3vw, 30px);
+  letter-spacing: -.8px;
+}
+
+.portal-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.portal-heading .eyebrow {
+  margin-bottom: 10px;
+}
+
+.portal-back {
+  margin: 0 0 24px;
+  padding: 0;
+  border: 0;
+  color: var(--teal-dark);
+  background: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.portal-choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.portal-choice-grid button {
+  min-height: 120px;
+  padding: 20px;
+  border: 1px solid #d9e4e6;
+  background: #f9fbfc;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+  transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.portal-choice-grid button:hover {
+  transform: translateY(-2px);
+  border-color: #83b9b5;
+  box-shadow: 0 12px 28px rgba(19, 58, 70, .08);
+}
+
+.portal-choice-grid strong,
+.portal-choice-grid span {
+  display: block;
+}
+
+.portal-choice-grid strong {
+  margin-bottom: 8px;
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+}
+
+.portal-choice-grid span,
+.portal-help {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.portal-help {
+  margin: 0;
+}
+
+.portal-form {
+  width: min(100%, 430px);
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.portal-form--wide {
+  width: 100%;
+  padding: 24px;
+  border: 1px solid #e0e9eb;
+  background: #fbfcfd;
+}
+
+.portal-form--wide h3 {
+  font-size: 20px;
+}
+
+.portal-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.portal-form label,
+.progress-form label {
+  display: grid;
+  gap: 7px;
+  color: #425b65;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.portal-form input,
+.progress-form input,
+.ai-form textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #cad9dc;
+  border-radius: 2px;
+  color: var(--ink);
+  background: #fff;
+  font: inherit;
+  font-size: 13px;
+}
+
+.ai-form textarea {
+  min-height: 110px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.portal-form input:focus,
+.progress-form input:focus,
+.ai-form textarea:focus {
+  border-color: var(--teal);
+  outline: 3px solid rgba(19, 125, 123, .14);
+}
+
+.portal-form .button,
+.ai-form .button {
+  justify-self: start;
+  border: 0;
+  cursor: pointer;
+}
+
+.button:disabled {
+  cursor: wait;
+  opacity: .65;
+  transform: none;
+}
+
+.button--quiet {
+  min-height: 38px;
+  border: 1px solid #d9e4e6;
+  color: var(--teal-dark);
+  background: #fff;
+  cursor: pointer;
+}
+
+.portal-alert {
+  margin: 20px 0 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--teal);
+  color: #315a58;
+  background: #edf7f4;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.portal-alert--error {
+  border-color: #b94d4d;
+  color: #803838;
+  background: #fff2f1;
+}
+
+.student-list {
+  margin-top: 38px;
+}
+
+.student-list > h3 {
+  font-size: 21px;
+}
+
+.student-list > p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.student-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 1.1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 20px 0;
+  border-top: 1px solid #e1e9eb;
+}
+
+.student-row__identity {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+}
+
+.student-row__identity strong {
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.student-row__identity > span:not(.risk-badge) {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.risk-badge {
+  padding: 5px 8px;
+  border-radius: 20px;
+  color: #27685e;
+  background: #e8f4ef;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.risk-badge--high {
+  color: #8a3c35;
+  background: #fae9e6;
+}
+
+.risk-badge--watch {
+  color: #80551c;
+  background: #fbf0d9;
+}
+
+.progress-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+  gap: 10px;
+}
+
+.progress-form input {
+  min-height: 40px;
+  padding: 8px;
+}
+
+.button--small {
+  min-height: 40px;
+  padding-inline: 14px;
+  border: 0;
+  color: #fff;
+  background: var(--teal);
+  cursor: pointer;
+}
+
+.student-profile {
+  display: grid;
+  gap: 20px;
+}
+
+.student-profile__details {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.student-profile__details strong {
+  color: var(--ink);
+  font-size: 16px;
+}
+
+.progress-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid #e0e9eb;
+  background: #fbfcfd;
+}
+
+.progress-metric {
+  display: grid;
+  gap: 9px;
+  padding: 17px;
+}
+
+.progress-metric + .progress-metric {
+  border-left: 1px solid #e0e9eb;
+}
+
+.progress-metric span {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.progress-metric strong {
+  color: var(--teal-dark);
+  font-family: "Manrope", sans-serif;
+  font-size: 21px;
+  text-transform: capitalize;
+}
+
+.risk-summary {
+  display: grid;
+  gap: 5px;
+  margin-top: 16px;
+  padding: 16px;
+  border-left: 3px solid #d3b363;
+  color: #735a27;
+  background: #fbf6e9;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.risk-summary--on_track {
+  border-color: var(--teal);
+  color: #315a58;
+  background: #edf7f4;
+}
+
+.ai-section {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid #e1e9eb;
+}
+
+.ai-section .eyebrow {
+  margin-bottom: 10px;
+}
+
+.ai-section h3 {
+  font-size: 20px;
+}
+
+.ai-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.ai-answer {
+  margin-top: 20px;
+  padding: 18px;
+  border: 1px solid #dce9e7;
+  background: #f5faf9;
+  color: #315a58;
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-wrap;
+}
+
+.ai-answer p {
+  margin: 8px 0 0;
+}
+
+.visually-hidden {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
 .portal-inner {
   display: grid;
   grid-template-columns: .9fr 1fr;
@@ -890,6 +1262,46 @@ a:focus-visible {
 
   .portal-section {
     padding-bottom: 58px;
+  }
+
+  .portal-panel {
+    padding: 22px 18px;
+  }
+
+  .portal-heading {
+    align-items: flex-start;
+  }
+
+  .portal-choice-grid,
+  .portal-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-form--wide {
+    padding: 18px 14px;
+  }
+
+  .student-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .progress-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .progress-form .button {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .progress-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-metric + .progress-metric {
+    border-top: 1px solid #e0e9eb;
+    border-left: 0;
   }
 
   .portal-links {

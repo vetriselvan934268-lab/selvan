@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Portal from "./components/Portal.jsx";
 
 const features = [
   {
@@ -194,26 +195,9 @@ function App() {
       </section>
 
       <section className="portal-section section-pad" id="portals">
-        <div className="page-width portal-inner">
-          <div>
-            <p className="eyebrow"><span /> Your next step</p>
-            <h2 className="section-title">There’s a place for <em>you here.</em></h2>
-            <p className="portal-intro">Choose the experience that fits your role on campus.</p>
-          </div>
-          <div className="portal-links">
-            <article className="portal-link">
-              <span className="portal-link__icon" aria-hidden="true">↗</span>
-              <span><strong>Student portal</strong><small>Learning, progress, and support</small></span>
-              <span className="portal-link__status">Coming soon</span>
-            </article>
-            <article className="portal-link">
-              <span className="portal-link__icon portal-link__icon--gold" aria-hidden="true">✳</span>
-              <span><strong>Educator &amp; admin</strong><small>Tools to help every student thrive</small></span>
-              <span className="portal-link__status">Coming soon</span>
-            </article>
-          </div>
+        <div className="page-width">
+          <Portal />
         </div>
-        <p className="page-width portal-note">Portal access is coming soon.</p>
       </section>
 
       <footer className="site-footer">
